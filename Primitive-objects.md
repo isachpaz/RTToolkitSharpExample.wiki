@@ -13,7 +13,7 @@
 
 > var eqd2 = EQD2Value.New(30.56, PhysicalDoseValue.DoseUnit.Gy);
 
-##EQD0 dose
+## EQD0 dose
 > var eqd0 = EQD0Value.InGy(30.56);
 
 > var eqd0 = EQD0Value.New(30.56, PhysicalDoseValue.DoseUnit.Gy);
