@@ -6,3 +6,7 @@ To print the values:
 
 `Debug.WriteLine(String.Join("\n", doseSamples));`
 
+Another way for physical dose is:
+
+`var doseSamples = DoseHelper.PhysicalDoseRange(start: 1.1, stop: 10.2, step: 0.5, bIncludeLastValue: true,`
+                `unit: PhysicalDoseValue.DoseUnit.cGy);`
