@@ -1,4 +1,8 @@
 # Primitive objects
+## Cell density
+`var cellDensity =  CellDensity.InCells_Per_CM3(1E+06);`
+`var cellDensity = CellDensity.New(1E+09, CellDensity.DensityUnit.Cells_per_CM3);`
+
 ## PhysicalDose
 `var dose = PhysicalDoseValue.InGy(12.4);`
 
