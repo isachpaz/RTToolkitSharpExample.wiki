@@ -21,6 +21,9 @@ Finally, we call the DVH factory class:
 `var ddvh = DVHFactory<PhysicalDoseValue>.FromDifferentialDoseVolumePairs(type: DVHType.DIFFERENTIAL, settings: settings, `
 `pairs: doseVolumePairs);`
 
+# Creating cumulative DVH
+
+`var cdvh = DVHFactory<PhysicalDoseValue>.FromDifferentialDoseVolumePairs(type: DVHType.CUMULATIVE, settings: settings, pairs: doseVolumePairs);`
 
 
 
