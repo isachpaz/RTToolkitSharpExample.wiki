@@ -1,5 +1,5 @@
 # Creating differential DVH 
-Let's say that our input consists of 100 voxels with volume of 8mm3 and each voxel receives a physical dose with a range from 0 Gy to 100 Gy.
+Let's say that our input consists of 100 voxels with volume of 8 mm^3 and each voxel receives a physical dose with a range from 0 Gy to 100 Gy.
 
 `int numberOfVoxels = 100;`
 
