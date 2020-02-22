@@ -9,19 +9,19 @@
 
 `var dose = 12.4.Gy()`
 
-`var dose = PhysicalDoseValue.New(10.0, PhysicalDoseValue.DoseUnit.Gy);`
+`var dose = PhysicalDoseValue.New(10.0, PhysicalDoseValue.DoseUnit.GY);`
 
 ## EQD2 dose
 `var eqd2 = EQD2Value.InGy(30.56);`
 
 `var eqd2 = 30.56.EQD2_Gy()`
 
-`var eqd2 = EQD2Value.New(30.56, PhysicalDoseValue.DoseUnit.Gy);`
+`var eqd2 = EQD2Value.New(30.56, PhysicalDoseValue.DoseUnit.GY);`
 
 ## EQD0 dose
 `var eqd0 = EQD0Value.InGy(30.56);`
 
-`var eqd0 = EQD0Value.New(30.56, PhysicalDoseValue.DoseUnit.Gy);`
+`var eqd0 = EQD0Value.New(30.56, PhysicalDoseValue.DoseUnit.GY);`
 
 ## Volume
 `var volumeInCm3 = VolumeValue.InCM3(123.456);`
