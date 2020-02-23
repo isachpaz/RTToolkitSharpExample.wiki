@@ -7,7 +7,7 @@ Let's say that our input consists of 100 voxels with volume of 8 mm^3 and each v
 
 `var volumes = Enumerable.Repeat(VolumeValue.New(8, VolumeValue.VolumeUnit.MM3), numberOfVoxels);`
 
-`var tuples = doses.Zip(volumes, (dose, volume) => Tuple.Create(dose, volume));`
+`var tuples = doses.Zip(volumes, (dose, volume) => Tuple.Create(dose, volume)).ToList();`
 
 `var doseVolumePairs = tuples.ToDVPoints();`
 
