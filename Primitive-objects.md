@@ -1,4 +1,7 @@
 # Primitive objects
+## Probability
+`var probability = ProbabilityValue.New(0.25);`
+
 ## Cell density
 `var cellDensity =  CellDensity.InCells_Per_CM3(1E+06);`
 
